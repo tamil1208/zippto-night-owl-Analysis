@@ -1,0 +1,15 @@
+# Do not commit restricted raw data files
+data/*.csv
+data/*.json
+data/*.zip
+
+# Large generated SQLite database & intermediate cleaned CSVs (rebuilt by src/step2_clean_and_m1.py)
+outputs/zippto.db
+outputs/cleaned_*.csv
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
