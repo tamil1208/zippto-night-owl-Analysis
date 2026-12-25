@@ -1,0 +1,5 @@
+city,orders,store_nights,actual_orders_per_store_night,variable_cm_per_order,fixed_cost_per_order,actual_cm_per_order,breakeven_orders_per_store_night,breakeven_additional_fee_per_order,breakeven_additional_aov
+Bengaluru,10070,224,44.96,49.39,51.16,-1.77,46.57,1.77,8.04
+Mumbai,8973,224,40.06,48.01,57.42,-9.41,47.91,9.41,42.77
+Gurugram,5239,224,23.39,47.68,98.34,-50.65,48.23,50.65,230.25
+Hyderabad,5061,224,22.59,49.65,101.8,-52.14,46.32,52.14,237.01

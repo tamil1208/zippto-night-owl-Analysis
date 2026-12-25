@@ -1,0 +1,115 @@
+{
+  "raw_rows": 340249,
+  "raw_utc_rows": 102224,
+  "raw_ist_rows": 238025,
+  "raw_test_rows": 917,
+  "raw_exact_full_row_dups": 1133,
+  "raw_duplicate_order_ids": 3702,
+  "duplicates_removed_by_status": {
+    "DELIVERED": 3477,
+    "REFUNDED": 123,
+    "CANCELLED": 102
+  },
+  "duplicates_removed_by_is_test": {
+    "False": 3685,
+    "True": 17
+  },
+  "duplicates_removed_if_test_dropped_first": 3685,
+  "test_removed_after_dedup": 900,
+  "status_counts_after_dedup_no_test": {
+    "DELIVERED": 316981,
+    "REFUNDED": 10005,
+    "CANCELLED": 8661
+  },
+  "clean_delivered_all_16w": 316981,
+  "clean_refunded_unique": 10005,
+  "clean_cancelled_unique": 8661,
+  "city_dirty_raw_rows": 102359,
+  "city_mapping_counts": [
+    {
+      "city_raw": "Bengaluru",
+      "city_clean": "Bengaluru",
+      "row_count": 80300
+    },
+    {
+      "city_raw": "bengaluru ",
+      "city_clean": "Bengaluru",
+      "row_count": 11624
+    },
+    {
+      "city_raw": "Bangalore",
+      "city_clean": "Bengaluru",
+      "row_count": 11578
+    },
+    {
+      "city_raw": "BLR",
+      "city_clean": "Bengaluru",
+      "row_count": 11501
+    },
+    {
+      "city_raw": "Gurugram",
+      "city_clean": "Gurugram",
+      "row_count": 42640
+    },
+    {
+      "city_raw": "Gurgaon",
+      "city_clean": "Gurugram",
+      "row_count": 9228
+    },
+    {
+      "city_raw": "gurugram",
+      "city_clean": "Gurugram",
+      "row_count": 9088
+    },
+    {
+      "city_raw": "Hyderabad",
+      "city_clean": "Hyderabad",
+      "row_count": 42111
+    },
+    {
+      "city_raw": "hyderabad ",
+      "city_clean": "Hyderabad",
+      "row_count": 9041
+    },
+    {
+      "city_raw": "Hyd",
+      "city_clean": "Hyderabad",
+      "row_count": 9035
+    },
+    {
+      "city_raw": "Mumbai",
+      "city_clean": "Mumbai",
+      "row_count": 72839
+    },
+    {
+      "city_raw": "Bombay",
+      "city_clean": "Mumbai",
+      "row_count": 15687
+    },
+    {
+      "city_raw": "mumbai",
+      "city_clean": "Mumbai",
+      "row_count": 15577
+    }
+  ],
+  "utc_raw_flipped_to_night": 10206,
+  "utc_raw_flipped_to_day": 7504,
+  "utc_since_launch_delivered_flipped_to_night": 8769,
+  "utc_since_launch_delivered_flipped_to_day": 3302,
+  "dup_ts_diff_after_fix": 0,
+  "dup_city_diff_after_fix": 0,
+  "dup_other_field_diffs": {},
+  "refund_matched": 10005,
+  "refund_unmatched": 0,
+  "refund_full_count": 66,
+  "refund_partial_count": 9939,
+  "discount_gt_gmv_delivered": 0,
+  "gmv_eq_1_delivered": 0,
+  "gmv_lt_50_delivered": 0,
+  "store_nights_total": 896,
+  "store_nights_active": 896,
+  "store_nights_zero_orders": 0,
+  "total_nights_since_launch": 56,
+  "launch_date": "2026-09-28",
+  "last_order_date": "2026-11-22"
+}

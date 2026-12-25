@@ -1,0 +1,141 @@
+{
+  "cost_sheet": {
+    "gross_margin_on_goods": 0.22,
+    "packaging_cost_per_order": 7.0,
+    "night_store_cost_per_store_per_night_inr": 2300.0,
+    "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+  },
+  "orders.csv": {
+    "rows": 340249,
+    "cols": 15,
+    "columns": [
+      "order_id",
+      "customer_id",
+      "store_id",
+      "rider_id",
+      "city",
+      "created_at",
+      "source_system",
+      "status",
+      "gmv",
+      "discount",
+      "delivery_fee",
+      "promo_code",
+      "promised_minutes",
+      "delivered_minutes",
+      "is_test"
+    ],
+    "nulls": {
+      "order_id": 0,
+      "customer_id": 0,
+      "store_id": 0,
+      "rider_id": 0,
+      "city": 0,
+      "created_at": 0,
+      "source_system": 0,
+      "status": 0,
+      "gmv": 0,
+      "discount": 0,
+      "delivery_fee": 0,
+      "promo_code": 280899,
+      "promised_minutes": 0,
+      "delivered_minutes": 18921,
+      "is_test": 0
+    },
+    "unique": {
+      "order_id": 336547,
+      "customer_id": 40403,
+      "store_id": 28,
+      "rider_id": 240,
+      "city": 13,
+      "created_at": 333070,
+      "source_system": 2,
+      "status": 3,
+      "gmv": 105242,
+      "discount": 5120,
+      "delivery_fee": 3,
+      "promo_code": 2,
+      "promised_minutes": 2,
+      "delivered_minutes": 24,
+      "is_test": 2
+    },
+    "exact_dups": 1133
+  },
+  "customers.csv": {
+    "rows": 42000,
+    "cols": 3,
+    "columns": [
+      "customer_id",
+      "city",
+      "signup_date"
+    ],
+    "nulls": {
+      "customer_id": 0,
+      "city": 0,
+      "signup_date": 0
+    },
+    "unique": {
+      "customer_id": 42000,
+      "city": 4,
+      "signup_date": 400
+    },
+    "exact_dups": 0
+  },
+  "stores.csv": {
+    "rows": 28,
+    "cols": 3,
+    "columns": [
+      "store_id",
+      "city",
+      "night_enabled"
+    ],
+    "nulls": {
+      "store_id": 0,
+      "city": 0,
+      "night_enabled": 0
+    },
+    "unique": {
+      "store_id": 28,
+      "city": 4,
+      "night_enabled": 2
+    },
+    "exact_dups": 0
+  },
+  "riders.csv": {
+    "rows": 240,
+    "cols": 2,
+    "columns": [
+      "rider_id",
+      "city"
+    ],
+    "nulls": {
+      "rider_id": 0,
+      "city": 0
+    },
+    "unique": {
+      "rider_id": 240,
+      "city": 4
+    },
+    "exact_dups": 0
+  },
+  "experiment_assignment.csv": {
+    "rows": 42000,
+    "cols": 3,
+    "columns": [
+      "customer_id",
+      "experiment_group",
+      "assigned_at"
+    ],
+    "nulls": {
+      "customer_id": 0,
+      "experiment_group": 0,
+      "assigned_at": 0
+    },
+    "unique": {
+      "customer_id": 42000,
+      "experiment_group": 2,
+      "assigned_at": 1
+    },
+    "exact_dups": 0
+  }
+}

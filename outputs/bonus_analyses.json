@@ -1,0 +1,162 @@
+{
+  "day_order_spillover": {
+    "naive_post_day_orders": {
+      "treatment_n": 8968,
+      "control_n": 33032,
+      "treatment_mean": 3.43912,
+      "control_mean": 3.4373,
+      "abs_diff": 0.00181,
+      "rel_lift_pct": 0.05,
+      "se": 0.03635,
+      "stat": 0.0499,
+      "df": 14284.6,
+      "p_value": 0.96021,
+      "ci95_low": -0.06944,
+      "ci95_high": 0.07306,
+      "significant_05": false
+    },
+    "pre_launch_day_orders_selection_check": {
+      "treatment_n": 8968,
+      "control_n": 33032,
+      "treatment_mean": 3.45395,
+      "control_mean": 3.39913,
+      "abs_diff": 0.05482,
+      "rel_lift_pct": 1.61,
+      "se": 0.03622,
+      "stat": 1.5135,
+      "df": 14242.0,
+      "p_value": 0.13018,
+      "ci95_low": -0.01617,
+      "ci95_high": 0.12581,
+      "significant_05": false
+    },
+    "did_day_orders_change": {
+      "treatment_n": 8968,
+      "control_n": 33032,
+      "treatment_mean": -0.01483,
+      "control_mean": 0.03818,
+      "abs_diff": -0.05301,
+      "rel_lift_pct": -138.85,
+      "se": 0.03115,
+      "stat": -1.7014,
+      "df": 14222.9,
+      "p_value": 0.088898,
+      "ci95_low": -0.11407,
+      "ci95_high": 0.00806,
+      "significant_05": false
+    },
+    "did_day_gmv_change": {
+      "treatment_n": 8968,
+      "control_n": 33032,
+      "treatment_mean": -14.53421,
+      "control_mean": 17.15286,
+      "abs_diff": -31.68707,
+      "rel_lift_pct": -184.73,
+      "se": 19.83855,
+      "stat": -1.5972,
+      "df": 14312.4,
+      "p_value": 0.11023,
+      "ci95_low": -70.56993,
+      "ci95_high": 7.19578,
+      "significant_05": false
+    },
+    "by_night_order_bucket": [
+      {
+        "night_bucket": "0 night orders",
+        "users": 33032,
+        "pre_day_orders_per_user": 3.3991,
+        "post_day_orders_per_user": 3.4373,
+        "delta_day_orders": 0.0382,
+        "post_day_gmv_per_user": 1978.0213
+      },
+      {
+        "night_bucket": "1 night order",
+        "users": 1281,
+        "pre_day_orders_per_user": 3.3396,
+        "post_day_orders_per_user": 3.4254,
+        "delta_day_orders": 0.0859,
+        "post_day_gmv_per_user": 1966.8223
+      },
+      {
+        "night_bucket": "2-3 night orders",
+        "users": 4116,
+        "pre_day_orders_per_user": 3.4791,
+        "post_day_orders_per_user": 3.4478,
+        "delta_day_orders": -0.0313,
+        "post_day_gmv_per_user": 1978.9394
+      },
+      {
+        "night_bucket": "4+ night orders",
+        "users": 3571,
+        "pre_day_orders_per_user": 3.466,
+        "post_day_orders_per_user": 3.4341,
+        "delta_day_orders": -0.0319,
+        "post_day_gmv_per_user": 1977.2721
+      }
+    ]
+  },
+  "night_demand_forecast": {
+    "model": "OLS Linear Trend + Day-of-Week Seasonality (trained on 56 nights, W9-W16)",
+    "backtest_window": "W15-W16 (14 days holdout)",
+    "backtest_mape_pct": 4.61,
+    "backtest_mae": 23.6,
+    "backtest_rmse": 26.7,
+    "daily_trend_slope": -1.053,
+    "weekly_trend_slope": -7.37,
+    "residual_sigma_daily": 25.49,
+    "dow_effects_vs_mon": {
+      "Tue": 14.3,
+      "Wed": 23.86,
+      "Thu": -4.09,
+      "Fri": 13.71,
+      "Sat": 9.27,
+      "Sun": 15.69
+    },
+    "weekly_forecast": [
+      {
+        "week_num": 17,
+        "start_date": "2026-11-23",
+        "end_date": "2026-11-29",
+        "forecast_orders": 3436,
+        "ci95_low": 3303,
+        "ci95_high": 3568,
+        "projected_cm_trend": -90233.72,
+        "projected_cm_per_order": -26.26,
+        "steady_state_orders": 3570
+      },
+      {
+        "week_num": 18,
+        "start_date": "2026-11-30",
+        "end_date": "2026-12-06",
+        "forecast_orders": 3384,
+        "ci95_low": 3252,
+        "ci95_high": 3516,
+        "projected_cm_trend": -92766.62,
+        "projected_cm_per_order": -27.41,
+        "steady_state_orders": 3570
+      },
+      {
+        "week_num": 19,
+        "start_date": "2026-12-07",
+        "end_date": "2026-12-13",
+        "forecast_orders": 3332,
+        "ci95_low": 3200,
+        "ci95_high": 3465,
+        "projected_cm_trend": -95299.52,
+        "projected_cm_per_order": -28.6,
+        "steady_state_orders": 3570
+      },
+      {
+        "week_num": 20,
+        "start_date": "2026-12-14",
+        "end_date": "2026-12-20",
+        "forecast_orders": 3281,
+        "ci95_low": 3149,
+        "ci95_high": 3413,
+        "projected_cm_trend": -97783.72,
+        "projected_cm_per_order": -29.8,
+        "steady_state_orders": 3570
+      }
+    ]
+  }
+}
